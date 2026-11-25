@@ -1,3 +1,15 @@
+/*****************************************************************************
+CSCI 466-1                     GROUP PROJECT                    DUE: 04DEC2026
+
+PROGRAMMERS: Tom Bernstein     - z2017107
+             Shawn DeCorrevont - z1979724
+             Kyler Dunn        - z2067174
+
+PURPOSE:    The purpose of this script is to create the tables required to be
+            used by the Karaoke Management System, in accordance with the 
+            ER-Diagram and resulting relational schema that the group
+            developed.
+******************************************************************************/
 
 INSERT INTO Artist (Artist_name) VALUES
 ('Queen'), ('Michael Jackson'), ('Adele'), ('Taylor Swift'), ('The Weeknd'),
@@ -144,3 +156,16 @@ INSERT INTO User (User_name) VALUES
 ('alex_m94'),('sarah.j'),('marcus_c'),('emily_r88'),
 ('david.t'),('chloe_a'),('ryan_p22'),('hannah.b'),
 ('jordan_t05'),('nathan_c');
+
+INSERT INTO Request (Date_time, Payment_amt, Req_type, KFileID, UserID) VALUES
+('2026-11-24 20:01:00', NULL, 'Free', 1, 1),
+('2026-11-24 20:04:00', NULL, 'Free', 12, 3),
+('2026-11-24 20:07:00', NULL, 'Free', 29, 2),
+('2026-11-24 20:11:00', NULL, 'Free', 36, 3),
+('2026-11-24 20:11:01', NULL, 'Free', 47, 5),
+('2026-11-24 21:02:00', 5.00, 'Paid', 9, 1),
+('2026-11-24 20:02:34', 20.00, 'Paid', 21, 9),
+('2026-11-24 22:03:00', 9999.99, 'Paid', 13, 8),
+('2026-11-24 23:01:00', 1160.01, 'Paid', 41, 7),
+('2026-11-24 20:04:00', 34.99, 'Paid', 6, 6);
+
