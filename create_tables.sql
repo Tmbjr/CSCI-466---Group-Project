@@ -47,7 +47,7 @@ User_name   VARCHAR(50) NOT NULL
 CREATE TABLE Request (
 ReqID        INT PRIMARY KEY AUTO_INCREMENT,
 Date_time    DATETIME NOT NULL,
-Payment_amt  DECIMAL(6,2),
+Payment_amt  DECIMAL(6,2) UNSIGNED,
 Req_type     VARCHAR(4) NOT NULL,
 KFileID      INT NOT NULL,
 UserID       INT NOT NULL,
