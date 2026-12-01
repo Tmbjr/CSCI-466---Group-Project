@@ -1,10 +1,10 @@
 <?php
 	session_start();
-	$username = "YOURZID";
-	$password = "YOUR PASS";
+	$username = "USER";
+	$password = "PASS";
 	
 	try { // if something goes wrong, an exception is thrown
-	$dsn = "mysql:host=courses;dbname=YOURZID";
+	$dsn = "mysql:host=courses;dbname=DATABASE";
 	$pdo = new PDO($dsn, $username, $password);
 	}
 	catch(PDOexception $e) { // handle that exception
@@ -63,7 +63,7 @@
 	$user = $_POST['user'];
 	$queue = $_POST['queue'];
 	$amount = $_POST['paymentAmount'];
-	if($amount === null || $amount === "" || $queue === "norm"){
+	if($amount === null || $amount === "" || $amount < 0 || $queue === "norm"){
 		$amount = 0;
 	}
 	if($_SESSION['UserID'] !== null){ $UserID = $_SESSION['UserID']; }
