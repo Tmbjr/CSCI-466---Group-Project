@@ -1,5 +1,5 @@
 /*****************************************************************************
-CSCI 466-1                     GROUP PROJECT                    DUE: 13NOV2026
+CSCI 466-1                     GROUP PROJECT                    DUE: 04DEC2026
 
 PROGRAMMERS: Tom Bernstein     - z2017107
              Shawn DeCorrevont - z1979724

@@ -5,10 +5,8 @@ PROGRAMMERS: Tom Bernstein     - z2017107
              Shawn DeCorrevont - z1979724
              Kyler Dunn        - z2067174
 
-PURPOSE:    The purpose of this script is to create the tables required to be
-            used by the Karaoke Management System, in accordance with the 
-            ER-Diagram and resulting relational schema that the group
-            developed.
+PURPOSE:    The purpose of this script is to fill the tables required to be
+            used by the Karaoke Management System, with sample data.
 ******************************************************************************/
 
 INSERT INTO Artist (Artist_name) VALUES
